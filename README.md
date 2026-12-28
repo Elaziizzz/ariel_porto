@@ -12,7 +12,6 @@ Portfolio statis (HTML, CSS, JavaScript) yang dibangun di atas template awal den
 - **Selected Work (Projects)**:
   - **POS Multi Investor — Karya Bahan Jaya Plavon** (galeri 5 screenshot dengan lightbox & tombol navigasi).
   - **Mindfull Qur'an** (galeri 7 screenshot dengan lightbox & tombol navigasi, termasuk catatan stack proyek keseluruhan).
-  - **J.A.R.V.I.S. — AI Workforce OS** (proyek eksperimental dalam pengembangan).
 - **DBS Coding Camp × Dicoding Certificates**:
   - Menampilkan seluruh 7 sertifikat beserta gambar, tanggal terbit/berlaku, ID kredensial, filter kategori, modal preview gambar, dan tombol menuju link verifikasi resmi Dicoding.
 - **Contact**: Email (`arielisme.id@gmail.com`) dengan tombol copy email, LinkedIn, dan GitHub.
